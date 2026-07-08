@@ -3,3 +3,5 @@ const express = require('express'); const db = require('../db'); const router = 
 // Course by ID route
 
 // Quiz verification
+
+// Course by ID route
